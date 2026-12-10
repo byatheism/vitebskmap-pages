@@ -1,0 +1,11 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "m0-demo",
+      "geometry": { "type": "Point", "coordinates": [30.2034, 55.1937] },
+      "properties": { "name": "Контрольная точка M0", "demo": true }
+    }
+  ]
+}
