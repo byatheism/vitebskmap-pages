@@ -3,9 +3,107 @@
   "features": [
     {
       "type": "Feature",
-      "id": "m0-demo",
-      "geometry": { "type": "Point", "coordinates": [30.2034, 55.1937] },
-      "properties": { "name": "Контрольная точка M0", "demo": true }
+      "id": "town-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20622,
+          55.19558
+        ]
+      },
+      "properties": {
+        "name": "Витебская ратуша",
+        "period": "1775 год",
+        "description": "Кирпичное здание ратуши построили на Торговой площади. В нём размещается Витебский областной краеведческий музей.",
+        "sources": [
+          {
+            "label": "Знай свой край",
+            "url": "https://my-places.by/places/vitebsk-ratusha"
+          },
+          {
+            "label": "Витебская энциклопедия",
+            "url": "https://evitebsk.com/wiki/Гражданская_архитектура_Витебска_и_окрестностей"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "governors-palace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20263,
+          55.19895
+        ]
+      },
+      "properties": {
+        "name": "Дворец губернатора",
+        "period": "XVIII–XIX века",
+        "description": "Старое крыло дворца относится к 1772 году. Здание на высоком левом берегу Западной Двины служило резиденцией витебских губернаторов.",
+        "sources": [
+          {
+            "label": "Витебская энциклопедия",
+            "url": "https://evitebsk.com/wiki/Гражданская_архитектура_Витебска_и_окрестностей"
+          },
+          {
+            "label": "Маршрут.by",
+            "url": "https://marshryt.by/poi/gubernatorskiy-dvorec-v-vitebske-rezidenciya-vlasti-istorii-i-f957e81c/"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "annunciation-church",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.20073,
+          55.19179
+        ]
+      },
+      "properties": {
+        "name": "Благовещенская церковь",
+        "period": "XII век, восстановление в XX веке",
+        "description": "Древний храм стоял у Западной Двины. Большую часть стен и своды восстановили в 1990-х годах.",
+        "sources": [
+          {
+            "label": "Соборы.ру",
+            "url": "https://sobory.ru/article/?object=05605"
+          },
+          {
+            "label": "Радзіма.org",
+            "url": "https://radzima.org/ru/object/5382.html"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "assumption-cathedral",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2026,
+          55.19593
+        ]
+      },
+      "properties": {
+        "name": "Успенский собор",
+        "period": "XVIII век, восстановление в XXI веке",
+        "description": "Собор стоит на Успенской горе. Нынешнее здание восстановлено на месте прежнего храма XVIII века.",
+        "sources": [
+          {
+            "label": "Радзіма.org",
+            "url": "https://radzima.org/ru/object/5429.html"
+          },
+          {
+            "label": "Соборы.ру",
+            "url": "https://sobory.ru/article/?object=52353"
+          }
+        ]
+      }
     }
   ]
 }
