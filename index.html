@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>VitebskMap — карта Витебска</title>
-    <script type="module" crossorigin src="./assets/index-D3mpDfjO.js"></script>
+    <script type="module" crossorigin src="./assets/index-DOU4kR6h.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/config-BPt1iPXN.js">
     <link rel="stylesheet" crossorigin href="./assets/config-CIGW-MKW.css">
     <link rel="stylesheet" crossorigin href="./assets/index-2RHKven4.css">
@@ -13,10 +13,9 @@
   <body>
     <header>
       <h1>VitebskMap</h1>
-      <a href="./calibration.html">Калибровка карты</a>
       <p id="layer-pending">Современная карта Витебска. План 1904 года готовится.</p>
       <fieldset id="layer-controls" hidden aria-label="Сравнение карт">
-        <label>Слой
+        <label>Выбор карты
           <select id="layer-mode">
             <option value="modern">Современная карта</option>
             <option value="overlay">Наложение плана 1904 года</option>
@@ -24,17 +23,10 @@
           </select>
         </label>
         <label id="layer-range-label" hidden>
-          <span>Непрозрачность плана</span>
+          <span>Прозрачность</span>
           <input id="layer-range" type="range" min="0" max="100" value="65">
         </label>
-        <button id="fit-plan" type="button" hidden>Весь план</button>
       </fieldset>
-      <p id="layer-note" hidden>Совмещение приблизительное. Точность зависит от участка.
-        <a href="https://www.evitebsk.com/wiki/Файл:1904.jpg">Источник скана</a>
-      </p>
-      <label id="places-control" hidden>Места
-        <select id="map-places"><option value="">Выбрать место</option></select>
-      </label>
       <p id="places-status" role="status" hidden>Не удалось загрузить метки.</p>
     </header>
     <main>
