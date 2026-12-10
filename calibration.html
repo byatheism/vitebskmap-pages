@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Калибровка карты — VitebskMap</title>
+  <style>
+    body { margin: 0; font: 16px system-ui, sans-serif; color: #202b31; background: #f9f8f3; }
+    main { max-width: 1500px; margin: auto; padding: 1rem; }
+    h1 { margin: .4rem 0; }
+    h2 { font-size: 1rem; margin: .5rem 0; }
+    .maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+    .pane { height: clamp(280px, 52vh, 650px); background: #e4e9e3; border: 1px solid #b5c3ba; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-block: .8rem; }
+    button, input { font: inherit; max-width: 100%; }
+    button { padding: .45rem .7rem; }
+    ol { padding-left: 1.75rem; }
+    li { margin-bottom: .35rem; }
+    li button { margin-left: .5rem; }
+    @media (max-width: 700px) { .maps { grid-template-columns: 1fr; } }
+  </style>
+  <script type="module" crossorigin src="./assets/calibration-DIbsPnAk.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/config-ToP3503Y.js">
+  <link rel="stylesheet" crossorigin href="./assets/config-CIGW-MKW.css">
+</head>
+<body>
+<main>
+  <a href="./">К карте Витебска</a>
+  <h1>Калибровка карты</h1>
+  <label>Скан плана <input id="scan-file" type="file" accept="image/*"></label>
+  <p>Выбери один и тот же ориентир на обеих картах. Сам скан остаётся в браузере.</p>
+  <div class="maps">
+    <section><h2>Исторический план</h2><div class="pane" id="scan-map" aria-label="Исторический план"></div></section>
+    <section><h2>Современная карта</h2><div class="pane" id="reference-map" aria-label="Современная карта"></div></section>
+  </div>
+  <div class="actions">
+    <label>Ориентир <input id="point-name" type="text" placeholder="Например, ратуша"></label>
+    <button id="add-pair" disabled>Сохранить пару</button>
+    <button id="clear-pair" disabled>Сбросить выбор</button>
+    <button id="export-pairs" disabled>Скачать точки JSON</button>
+  </div>
+  <p id="calibration-status" role="status">Выбери файл плана, чтобы начать.</p>
+  <p id="fit-status" role="status"></p>
+  <ol id="pairs" aria-label="Сохранённые пары"></ol>
+</main>
+</body>
+</html>
