@@ -5,21 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>VitebskMap — карта Витебска</title>
-    <script type="module" crossorigin src="./assets/index-DqOOfwXU.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/config-BVsYAPEU.js">
+    <script type="module" crossorigin src="./assets/index-B0QUm_XO.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/config-C7jB2Da3.js">
     <link rel="stylesheet" crossorigin href="./assets/config-CIGW-MKW.css">
-    <link rel="stylesheet" crossorigin href="./assets/index-Bc1BFeEc.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CQ0pKGLx.css">
   </head>
   <body>
     <header>
-      <h1>VitebskMap <small class="app-version" aria-label="Версия 0.1.10">v0.1.10</small></h1>
-      <p id="layer-pending">Современная карта Витебска. План 1904 года готовится.</p>
+      <h1>VitebskMap <small class="app-version" aria-label="Версия 0.1.11">v0.1.11</small></h1>
+      <p id="layer-pending">Загрузка карты Витебска…</p>
       <fieldset id="layer-controls" hidden aria-label="Сравнение карт">
         <label>Выбор карты
           <select id="layer-mode">
             <option value="modern">Современная карта</option>
-            <option value="overlay">Наложение плана 1904 года</option>
-            <option value="swipe">Сравнение шторкой</option>
+            <optgroup label="Наложение">
+              <option value="overlay">Наложение плана 1904 года</option>
+              <option value="late">План 1904 года (позднее издание)</option>
+            </optgroup>
+            <optgroup label="Сравнение с современной картой">
+              <option value="swipe">План 1904 года • шторка</option>
+              <option value="late-swipe">Позднее издание • шторка</option>
+            </optgroup>
           </select>
         </label>
         <label id="layer-range-label" hidden>
